@@ -41,7 +41,6 @@ python main.py
 
 ## Next steps
 
-1. Create a Cloudflare account and an R2 bucket for raw and derived datasets.
-2. Copy [.env.example](.env.example) to .env and fill in your R2 credentials.
+- Put CSV or Parquet files into the local data folder or point GOOGLE_DRIVE_FOLDER to a Google Drive folder.
 3. Replace placeholder data loading logic with real ingestion pipelines.
 4. Add charting and dashboard views for the highest-priority indicators.

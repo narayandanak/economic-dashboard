@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from india.r2_storage_layout import get_storage_bucket, get_storage_key
+from data.google_drive import resolve_data_file
 
 
 RAW_SERIES = [
@@ -70,8 +70,7 @@ def build_catalog_dataframe() -> pd.DataFrame:
             {
                 **row,
                 "catalog_type": "Derived" if row["is_derived"] else "Raw",
-                "r2_bucket": get_storage_bucket(row["is_derived"]),
-                "r2_key": get_storage_key(row["group"], row["item"], row["is_derived"]),
+                "data_file": resolve_data_file(f"{row['item'].lower().replace(' ', '_')}.csv"),
             }
         )
     return pd.DataFrame(rows)

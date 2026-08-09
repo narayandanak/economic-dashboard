@@ -9,7 +9,7 @@ if str(SRC) not in sys.path:
     sys.path.append(str(SRC))
 
 from india.catalog import build_catalog_dataframe, save_catalog
-from india.r2_client import get_r2_settings, validate_r2_settings
+from data.google_drive import list_available_data_files
 
 
 def main() -> None:
@@ -18,14 +18,8 @@ def main() -> None:
 
     print(f"Catalog rows: {len(catalog)}")
     print(f"Catalog saved to: {output_path}")
-    print("R2 configuration:")
-    print(get_r2_settings())
-
-    missing = validate_r2_settings()
-    if missing:
-        print(f"Missing R2 values: {', '.join(missing)}")
-    else:
-        print("R2 configuration is complete.")
+    print("Google Drive data files:")
+    print(list_available_data_files())
 
 
 if __name__ == "__main__":

@@ -1,0 +1,50 @@
+item,group,data_type,frequency,relevance,meaning,source,is_derived,catalog_type,derived_from
+Real GDP Growth,Economic Activity & Government Revenue,Raw,Quarterly,Very High,Inflation-adjusted economic growth,MOSPI,False,Raw,
+Nominal GDP,Economic Activity & Government Revenue,Raw,Quarterly,Very High,Current-price size of economy,MOSPI,False,Raw,
+IIP Growth,Economic Activity & Government Revenue,Raw,Monthly,Very High,Industrial production momentum,MOSPI,False,Raw,
+GST Gross Collections,Economic Activity & Government Revenue,Raw,Monthly,Very High,High-frequency indicator of economic activity and formalization,GST / Govt.,False,Raw,
+GST Domestic Collections,Economic Activity & Government Revenue,Raw,Monthly,Very High,Domestic economic activity,GST / Govt.,False,Raw,
+GST Import Collections,Economic Activity & Government Revenue,Raw,Monthly,High,Import activity and tax contribution,GST / Govt.,False,Raw,
+Income-tax Collections,Economic Activity & Government Revenue,Raw,Monthly,Medium,Income/profit and government revenue momentum,CBDT / Govt.,False,Raw,
+Unemployment Rate,Economic Activity & Government Revenue,Raw,Monthly,Very High,Labour-market health and economic slack,CMIE / PLFS,False,Raw,
+CPI Inflation,Inflation,Raw,Monthly,Very High,Consumer-price pressure,MOSPI,False,Raw,
+Core CPI Inflation,Inflation,Raw/Derived,Monthly,Very High,Underlying inflation pressure,MOSPI,False,Raw,
+Repo Rate,"Monetary Policy, Interest Rates & Liquidity",Raw,Daily,Very High,RBI policy rate,RBI,False,Raw,
+System Liquidity,"Monetary Policy, Interest Rates & Liquidity",Raw,Daily,Very High,Banking-system liquidity surplus/deficit,RBI,False,Raw,
+M3 Growth,"Monetary Policy, Interest Rates & Liquidity",Raw,Monthly,Very High,Broad-money expansion,RBI,False,Raw,
+10Y India G-Sec Yield,"Monetary Policy, Interest Rates & Liquidity",Raw,Daily,Very High,Long-term sovereign borrowing cost,RBI / FBIL,False,Raw,
+USD/INR,"Monetary Policy, Interest Rates & Liquidity",Raw,Daily,Very High,Rupee strength / external pressure,RBI,False,Raw,
+FX Reserves,"Monetary Policy, Interest Rates & Liquidity",Raw,Weekly,Very High,External liquidity buffer,RBI,False,Raw,
+Total Bank Credit,Credit Cycle,Raw,Monthly,Very High,Total banking-sector lending,RBI,False,Raw,
+Bank Credit Growth,Credit Cycle,Raw/Derived,Monthly,Very High,Pace of credit expansion,RBI,False,Raw,
+Deposit Growth,Credit Cycle,Raw/Derived,Monthly,Very High,Growth of bank funding,RBI,False,Raw,
+Agriculture Credit Growth,Credit Cycle,Raw/Derived,Monthly,Medium,Credit availability to agriculture,RBI,False,Raw,
+Industry Credit Growth,Credit Cycle,Raw/Derived,Monthly,Very High,Business/industrial credit cycle,RBI,False,Raw,
+Services Credit Growth,Credit Cycle,Raw/Derived,Monthly,Very High,Services-sector financing,RBI,False,Raw,
+Personal Credit Growth,Credit Cycle,Raw/Derived,Monthly,Very High,Household/consumer borrowing,RBI,False,Raw,
+Gross NPA Ratio,Banking System Health,Raw,Quarterly,Very High,Overall banking asset-quality stress,RBI,False,Raw,
+Net NPA Ratio,Banking System Health,Raw,Quarterly,Very High,NPAs after provisions,RBI,False,Raw,
+PSU Bank Gross NPA Ratio,Banking System Health,Raw,Quarterly,Very High,Asset-quality stress in public-sector banks,RBI,False,Raw,
+Private Bank Gross NPA Ratio,Banking System Health,Raw,Quarterly,Very High,Asset-quality stress in private banks,RBI,False,Raw,
+Slippage Ratio,Banking System Health,Raw,Quarterly,Very High,New loans becoming NPAs,RBI,False,Raw,
+Provision Coverage Ratio,Banking System Health,Raw,Quarterly,Very High,Bank protection against bad loans,RBI,False,Raw,
+FII/FPI Gross Buy,Capital Flows,Raw,Daily,High,Foreign institutional purchases,NSE / SEBI,False,Raw,
+FII/FPI Gross Sell,Capital Flows,Raw,Daily,High,Foreign institutional sales,NSE / SEBI,False,Raw,
+DII Gross Buy,Capital Flows,Raw,Daily,High,Domestic institutional purchases,NSE,False,Raw,
+DII Gross Sell,Capital Flows,Raw,Daily,High,Domestic institutional sales,NSE,False,Raw,
+Real Policy Rate,"Monetary Policy, Interest Rates & Liquidity",Derived,Monthly,Very High,Monetary tightness after inflation,Repo − CPI,True,Derived,"Repo Rate, CPI Inflation"
+Real 10Y G-Sec Yield,"Monetary Policy, Interest Rates & Liquidity",Derived,Monthly,Very High,Real long-term interest rate,10Y G-Sec − CPI,True,Derived,"10Y India G-Sec Yield, CPI Inflation"
+10Y–Repo Spread,"Monetary Policy, Interest Rates & Liquidity",Derived,Daily,Very High,Relationship between long- and short-term rates,Derived,True,Derived,"10Y India G-Sec Yield, Repo Rate"
+Credit/GDP,Credit Cycle,Derived,Quarterly,Very High,Banking credit relative to economic size,RBI + MOSPI,True,Derived,"Total Bank Credit, Nominal GDP"
+Change in Credit/GDP,Credit Cycle,Derived,Quarterly,Very High,Direction/acceleration of financial cycle,Derived,True,Derived,Credit/GDP
+Personal Credit Share,Credit Cycle,Derived,Monthly,Very High,Household share of banking credit,RBI,True,Derived,"Personal Credit Growth, Total Bank Credit"
+Industry Credit Share,Credit Cycle,Derived,Monthly,Very High,Industry share of banking credit,RBI,True,Derived,"Industry Credit Growth, Total Bank Credit"
+Incremental Credit Allocation,Credit Cycle,Derived,Monthly,Very High,Where new credit is flowing,RBI,True,Derived,"Agriculture Credit Growth, Industry Credit Growth, Services Credit Growth, Personal Credit Growth"
+GST YoY Growth,Economic Activity & Government Revenue,Derived,Monthly,Very High,Year-on-year growth in GST collections,Derived,True,Derived,GST Gross Collections
+GST 3M Growth,Economic Activity & Government Revenue,Derived,Monthly,Very High,Three-month growth rate in GST collections,Derived,True,Derived,GST Gross Collections
+FII 5D,Capital Flows,Derived,Daily,Very High,Short-term foreign-flow momentum,Derived,True,Derived,FII/FPI Net Flow
+FII 1M,Capital Flows,Derived,Daily,Very High,One-month foreign-flow trend,Derived,True,Derived,FII/FPI Net Flow
+FII 3M,Capital Flows,Derived,Daily,Very High,Medium-term foreign-flow trend/reversal,Derived,True,Derived,FII/FPI Net Flow
+DII 1M,Capital Flows,Derived,Daily,Very High,One-month domestic-flow trend,Derived,True,Derived,DII Net Flow
+DII 3M,Capital Flows,Derived,Daily,Very High,Medium-term domestic-flow trend,Derived,True,Derived,DII Net Flow
+FII + DII,Capital Flows,Derived,Daily,Very High,Combined institutional equity flow,Derived,True,Derived,"FII/FPI Net Flow, DII Net Flow"

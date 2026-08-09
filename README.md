@@ -27,8 +27,8 @@ This workspace contains a Python-first starter project for an India economic das
 ## Files
 
 - [main.py](main.py)
-- [src/india_dashboard_catalog.py](src/india_dashboard_catalog.py)
-- [src/r2_client.py](src/r2_client.py)
+- [src/india/catalog.py](src/india/catalog.py)
+- [src/india/r2_client.py](src/india/r2_client.py)
 - [data/india_data_catalog.csv](data/india_data_catalog.csv)
 
 ## How to run

@@ -8,8 +8,8 @@ SRC = ROOT / "src"
 if str(SRC) not in sys.path:
     sys.path.append(str(SRC))
 
-from india_dashboard_catalog import build_catalog_dataframe, save_catalog
-from r2_client import get_r2_settings, validate_r2_settings
+from india.catalog import build_catalog_dataframe, save_catalog
+from india.r2_client import get_r2_settings, validate_r2_settings
 
 
 def main() -> None:

@@ -1,0 +1,50 @@
+item,group,data_type,frequency,relevance,meaning,source,is_derived,catalog_type,r2_bucket,r2_key,derived_from
+Real GDP Growth,Economic Activity & Government Revenue,Raw,Quarterly,Very High,Inflation-adjusted economic growth,MOSPI,False,Raw,india-economic-raw,raw/economic-activity-and-government-revenue/real-gdp-growth.parquet,
+Nominal GDP,Economic Activity & Government Revenue,Raw,Quarterly,Very High,Current-price size of economy,MOSPI,False,Raw,india-economic-raw,raw/economic-activity-and-government-revenue/nominal-gdp.parquet,
+IIP Growth,Economic Activity & Government Revenue,Raw,Monthly,Very High,Industrial production momentum,MOSPI,False,Raw,india-economic-raw,raw/economic-activity-and-government-revenue/iip-growth.parquet,
+GST Gross Collections,Economic Activity & Government Revenue,Raw,Monthly,Very High,High-frequency indicator of economic activity and formalization,GST / Govt.,False,Raw,india-economic-raw,raw/economic-activity-and-government-revenue/gst-gross-collections.parquet,
+GST Domestic Collections,Economic Activity & Government Revenue,Raw,Monthly,Very High,Domestic economic activity,GST / Govt.,False,Raw,india-economic-raw,raw/economic-activity-and-government-revenue/gst-domestic-collections.parquet,
+GST Import Collections,Economic Activity & Government Revenue,Raw,Monthly,High,Import activity and tax contribution,GST / Govt.,False,Raw,india-economic-raw,raw/economic-activity-and-government-revenue/gst-import-collections.parquet,
+Income-tax Collections,Economic Activity & Government Revenue,Raw,Monthly,Medium,Income/profit and government revenue momentum,CBDT / Govt.,False,Raw,india-economic-raw,raw/economic-activity-and-government-revenue/income-tax-collections.parquet,
+Unemployment Rate,Economic Activity & Government Revenue,Raw,Monthly,Very High,Labour-market health and economic slack,CMIE / PLFS,False,Raw,india-economic-raw,raw/economic-activity-and-government-revenue/unemployment-rate.parquet,
+CPI Inflation,Inflation,Raw,Monthly,Very High,Consumer-price pressure,MOSPI,False,Raw,india-economic-raw,raw/inflation/cpi-inflation.parquet,
+Core CPI Inflation,Inflation,Raw/Derived,Monthly,Very High,Underlying inflation pressure,MOSPI,False,Raw,india-economic-raw,raw/inflation/core-cpi-inflation.parquet,
+Repo Rate,"Monetary Policy, Interest Rates & Liquidity",Raw,Daily,Very High,RBI policy rate,RBI,False,Raw,india-economic-raw,raw/monetary-policy-interest-rates-and-liquidity/repo-rate.parquet,
+System Liquidity,"Monetary Policy, Interest Rates & Liquidity",Raw,Daily,Very High,Banking-system liquidity surplus/deficit,RBI,False,Raw,india-economic-raw,raw/monetary-policy-interest-rates-and-liquidity/system-liquidity.parquet,
+M3 Growth,"Monetary Policy, Interest Rates & Liquidity",Raw,Monthly,Very High,Broad-money expansion,RBI,False,Raw,india-economic-raw,raw/monetary-policy-interest-rates-and-liquidity/m3-growth.parquet,
+10Y India G-Sec Yield,"Monetary Policy, Interest Rates & Liquidity",Raw,Daily,Very High,Long-term sovereign borrowing cost,RBI / FBIL,False,Raw,india-economic-raw,raw/monetary-policy-interest-rates-and-liquidity/10y-india-g-sec-yield.parquet,
+USD/INR,"Monetary Policy, Interest Rates & Liquidity",Raw,Daily,Very High,Rupee strength / external pressure,RBI,False,Raw,india-economic-raw,raw/monetary-policy-interest-rates-and-liquidity/usd-inr.parquet,
+FX Reserves,"Monetary Policy, Interest Rates & Liquidity",Raw,Weekly,Very High,External liquidity buffer,RBI,False,Raw,india-economic-raw,raw/monetary-policy-interest-rates-and-liquidity/fx-reserves.parquet,
+Total Bank Credit,Credit Cycle,Raw,Monthly,Very High,Total banking-sector lending,RBI,False,Raw,india-economic-raw,raw/credit-cycle/total-bank-credit.parquet,
+Bank Credit Growth,Credit Cycle,Raw/Derived,Monthly,Very High,Pace of credit expansion,RBI,False,Raw,india-economic-raw,raw/credit-cycle/bank-credit-growth.parquet,
+Deposit Growth,Credit Cycle,Raw/Derived,Monthly,Very High,Growth of bank funding,RBI,False,Raw,india-economic-raw,raw/credit-cycle/deposit-growth.parquet,
+Agriculture Credit Growth,Credit Cycle,Raw/Derived,Monthly,Medium,Credit availability to agriculture,RBI,False,Raw,india-economic-raw,raw/credit-cycle/agriculture-credit-growth.parquet,
+Industry Credit Growth,Credit Cycle,Raw/Derived,Monthly,Very High,Business/industrial credit cycle,RBI,False,Raw,india-economic-raw,raw/credit-cycle/industry-credit-growth.parquet,
+Services Credit Growth,Credit Cycle,Raw/Derived,Monthly,Very High,Services-sector financing,RBI,False,Raw,india-economic-raw,raw/credit-cycle/services-credit-growth.parquet,
+Personal Credit Growth,Credit Cycle,Raw/Derived,Monthly,Very High,Household/consumer borrowing,RBI,False,Raw,india-economic-raw,raw/credit-cycle/personal-credit-growth.parquet,
+Gross NPA Ratio,Banking System Health,Raw,Quarterly,Very High,Overall banking asset-quality stress,RBI,False,Raw,india-economic-raw,raw/banking-system-health/gross-npa-ratio.parquet,
+Net NPA Ratio,Banking System Health,Raw,Quarterly,Very High,NPAs after provisions,RBI,False,Raw,india-economic-raw,raw/banking-system-health/net-npa-ratio.parquet,
+PSU Bank Gross NPA Ratio,Banking System Health,Raw,Quarterly,Very High,Asset-quality stress in public-sector banks,RBI,False,Raw,india-economic-raw,raw/banking-system-health/psu-bank-gross-npa-ratio.parquet,
+Private Bank Gross NPA Ratio,Banking System Health,Raw,Quarterly,Very High,Asset-quality stress in private banks,RBI,False,Raw,india-economic-raw,raw/banking-system-health/private-bank-gross-npa-ratio.parquet,
+Slippage Ratio,Banking System Health,Raw,Quarterly,Very High,New loans becoming NPAs,RBI,False,Raw,india-economic-raw,raw/banking-system-health/slippage-ratio.parquet,
+Provision Coverage Ratio,Banking System Health,Raw,Quarterly,Very High,Bank protection against bad loans,RBI,False,Raw,india-economic-raw,raw/banking-system-health/provision-coverage-ratio.parquet,
+FII/FPI Gross Buy,Capital Flows,Raw,Daily,High,Foreign institutional purchases,NSE / SEBI,False,Raw,india-economic-raw,raw/capital-flows/fii-fpi-gross-buy.parquet,
+FII/FPI Gross Sell,Capital Flows,Raw,Daily,High,Foreign institutional sales,NSE / SEBI,False,Raw,india-economic-raw,raw/capital-flows/fii-fpi-gross-sell.parquet,
+DII Gross Buy,Capital Flows,Raw,Daily,High,Domestic institutional purchases,NSE,False,Raw,india-economic-raw,raw/capital-flows/dii-gross-buy.parquet,
+DII Gross Sell,Capital Flows,Raw,Daily,High,Domestic institutional sales,NSE,False,Raw,india-economic-raw,raw/capital-flows/dii-gross-sell.parquet,
+Real Policy Rate,"Monetary Policy, Interest Rates & Liquidity",Derived,Monthly,Very High,Monetary tightness after inflation,Repo − CPI,True,Derived,india-economic-derived,derived/monetary-policy-interest-rates-and-liquidity/real-policy-rate.parquet,"Repo Rate, CPI Inflation"
+Real 10Y G-Sec Yield,"Monetary Policy, Interest Rates & Liquidity",Derived,Monthly,Very High,Real long-term interest rate,10Y G-Sec − CPI,True,Derived,india-economic-derived,derived/monetary-policy-interest-rates-and-liquidity/real-10y-g-sec-yield.parquet,"10Y India G-Sec Yield, CPI Inflation"
+10Y–Repo Spread,"Monetary Policy, Interest Rates & Liquidity",Derived,Daily,Very High,Relationship between long- and short-term rates,Derived,True,Derived,india-economic-derived,derived/monetary-policy-interest-rates-and-liquidity/10y-repo-spread.parquet,"10Y India G-Sec Yield, Repo Rate"
+Credit/GDP,Credit Cycle,Derived,Quarterly,Very High,Banking credit relative to economic size,RBI + MOSPI,True,Derived,india-economic-derived,derived/credit-cycle/credit-gdp.parquet,"Total Bank Credit, Nominal GDP"
+Change in Credit/GDP,Credit Cycle,Derived,Quarterly,Very High,Direction/acceleration of financial cycle,Derived,True,Derived,india-economic-derived,derived/credit-cycle/change-in-credit-gdp.parquet,Credit/GDP
+Personal Credit Share,Credit Cycle,Derived,Monthly,Very High,Household share of banking credit,RBI,True,Derived,india-economic-derived,derived/credit-cycle/personal-credit-share.parquet,"Personal Credit Growth, Total Bank Credit"
+Industry Credit Share,Credit Cycle,Derived,Monthly,Very High,Industry share of banking credit,RBI,True,Derived,india-economic-derived,derived/credit-cycle/industry-credit-share.parquet,"Industry Credit Growth, Total Bank Credit"
+Incremental Credit Allocation,Credit Cycle,Derived,Monthly,Very High,Where new credit is flowing,RBI,True,Derived,india-economic-derived,derived/credit-cycle/incremental-credit-allocation.parquet,"Agriculture Credit Growth, Industry Credit Growth, Services Credit Growth, Personal Credit Growth"
+GST YoY Growth,Economic Activity & Government Revenue,Derived,Monthly,Very High,Year-on-year growth in GST collections,Derived,True,Derived,india-economic-derived,derived/economic-activity-and-government-revenue/gst-yoy-growth.parquet,GST Gross Collections
+GST 3M Growth,Economic Activity & Government Revenue,Derived,Monthly,Very High,Three-month growth rate in GST collections,Derived,True,Derived,india-economic-derived,derived/economic-activity-and-government-revenue/gst-3m-growth.parquet,GST Gross Collections
+FII 5D,Capital Flows,Derived,Daily,Very High,Short-term foreign-flow momentum,Derived,True,Derived,india-economic-derived,derived/capital-flows/fii-5d.parquet,FII/FPI Net Flow
+FII 1M,Capital Flows,Derived,Daily,Very High,One-month foreign-flow trend,Derived,True,Derived,india-economic-derived,derived/capital-flows/fii-1m.parquet,FII/FPI Net Flow
+FII 3M,Capital Flows,Derived,Daily,Very High,Medium-term foreign-flow trend/reversal,Derived,True,Derived,india-economic-derived,derived/capital-flows/fii-3m.parquet,FII/FPI Net Flow
+DII 1M,Capital Flows,Derived,Daily,Very High,One-month domestic-flow trend,Derived,True,Derived,india-economic-derived,derived/capital-flows/dii-1m.parquet,DII Net Flow
+DII 3M,Capital Flows,Derived,Daily,Very High,Medium-term domestic-flow trend,Derived,True,Derived,india-economic-derived,derived/capital-flows/dii-3m.parquet,DII Net Flow
+FII + DII,Capital Flows,Derived,Daily,Very High,Combined institutional equity flow,Derived,True,Derived,india-economic-derived,derived/capital-flows/fii-+-dii.parquet,"FII/FPI Net Flow, DII Net Flow"

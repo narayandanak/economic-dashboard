@@ -1,6 +1,6 @@
 # India Economic Dashboard
 
-This workspace now contains a starter project for an India economic dashboard that reflects the final data taxonomy you outlined.
+This workspace contains a Python-first starter project for an India economic dashboard that reflects the final data taxonomy you outlined.
 
 ## What is included
 
@@ -12,7 +12,7 @@ This workspace now contains a starter project for an India economic dashboard th
   - Banking system health
   - Capital flows
 - A dedicated list of derived indicators for later modelling and risk analysis
-- A notebook scaffold for exploration and future integration with Cloudflare R2 storage
+- A Python entry point for generating the catalog and preparing future cloud storage integration
 
 ## Repository and data architecture
 
@@ -26,12 +26,22 @@ This workspace now contains a starter project for an India economic dashboard th
 
 ## Files
 
-- [notebooks/india_economic_dashboard.ipynb](notebooks/india_economic_dashboard.ipynb)
+- [main.py](main.py)
 - [src/india_dashboard_catalog.py](src/india_dashboard_catalog.py)
+- [src/r2_client.py](src/r2_client.py)
 - [data/india_data_catalog.csv](data/india_data_catalog.csv)
+
+## How to run
+
+Run the project from the repository root with:
+
+```bash
+python main.py
+```
 
 ## Next steps
 
-1. Connect the notebook to Cloudflare R2 buckets for raw and derived datasets.
-2. Replace placeholder data loading logic with real ingestion pipelines.
-3. Add charting and dashboard views for the highest-priority indicators.
+1. Create a Cloudflare account and an R2 bucket for raw and derived datasets.
+2. Copy [.env.example](.env.example) to .env and fill in your R2 credentials.
+3. Replace placeholder data loading logic with real ingestion pipelines.
+4. Add charting and dashboard views for the highest-priority indicators.

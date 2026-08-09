@@ -4,6 +4,8 @@ import os
 from pathlib import Path
 from typing import Optional
 
+from data.google_drive_api import download_drive_file, list_drive_files
+
 
 def get_data_dir() -> Path:
     return Path(__file__).resolve().parents[1] / "data"
@@ -39,4 +41,12 @@ def list_available_data_files() -> list[str]:
         if drive_folder.exists():
             files.extend(sorted([p.name for p in drive_folder.glob("*") if p.is_file()]))
         files = sorted(set(files))
+
+    folder_id = os.getenv("GOOGLE_DRIVE_FOLDER_ID", "").strip()
+    if folder_id:
+        drive_files = list_drive_files(folder_id)
+        names = [item.get("name", "") for item in drive_files if item.get("name")]
+        files.extend(names)
+        files = sorted(set(files))
+
     return files
